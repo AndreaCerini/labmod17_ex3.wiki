@@ -47,11 +47,13 @@
 ![](https://github.com/AndreaCerini/labmod17_ex3/blob/master/img/tutorial/23.JPG)
 ### 21_ Estrudere di 5 ed eliminare le facce in superficie e quelle laterali, aggiungere un modificatore simmetry.
 ![](https://github.com/AndreaCerini/labmod17_ex3/blob/master/img/tutorial/24.JPG)
-### 22_ 
-### 23_
-### 24_
-### 25_
-### 26_
-### 27_
-### 28_
-### 29_
+### 22_ Applicare un edit poly, selezionare il bordo superiore e scalare leggermente sugli assi x e z tenendo premuto
+### 23_Sempre con lo stesso bordo selezionato muoversi sull'asse y tenendo shift premuto.
+![](https://github.com/AndreaCerini/labmod17_ex3/blob/master/img/tutorial/25.JPG)
+### 24_ Usare Cap per chiudere il foro più grande.
+### 25_ Portare il valore crease dei loop indicati a 1.
+![](https://github.com/AndreaCerini/labmod17_ex3/blob/master/img/tutorial/26.JPG)
+### 26_ Utilizzare inset nella faccia grande e spostare la nuova faccia ottenuta sull'asse y per creare una leggera bombatura.
+![](https://github.com/AndreaCerini/labmod17_ex3/blob/master/img/tutorial/27.JPG)
+### 27_ Applicare un turbosmooth con 3 iterazioni.
+![](https://github.com/AndreaCerini/labmod17_ex3/blob/master/img/tutorial/28.JPG)
